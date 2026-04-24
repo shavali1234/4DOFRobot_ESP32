@@ -1,0 +1,6 @@
+servo motor
+1)base (0-180), initial=70
+2)shoulder (50-150), initial=100
+3)elbow(0-180), initial=70
+4)waist (0-180), initial=75
+5)gripper (80-130), initial=90
