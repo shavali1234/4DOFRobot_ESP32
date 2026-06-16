@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 10px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.btn-group button {
+  margin: 5px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #334155;
+  color: white;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.primary {
+  background: #38bdf8;
+  color: black;
+}
+
+/* CONTROL CARD */
+.control-card {
+  background: #1e293b;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.control-row {
+  display: flex;
+  flex-wrap: wrap;   /* 🔥 FIX */
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.control-row button {
+  min-width: 60px;
+}
+
+/* VALUES */
+.value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* ACTION BUTTONS */
+.action {
+  background: #22c55e;
+  color: black;
+  font-weight: bold;
+}
+
+.danger {
+  background: #ef4444;
+  color: white;
+  font-weight: bold;
+}
+
+
+.dev-list {
+  list-style: none;
+  padding: 0;
+}
+
+.dev-list li {
+  background: #334155;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+}
